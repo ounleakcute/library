@@ -1,0 +1,124 @@
+.app-layout.school-theme {
+  --paper: #edf2eb;
+  --paper-light: #f8faf6;
+  --paper-dark: #dce6dc;
+  --ink: #111612;
+  --ink-soft: #4c5a50;
+  --brown: #123d2b;
+  --gold: #c6a23a;
+  --gold-light: #e4c75a;
+  --burgundy: #123d2b;
+  --school-green: #123d2b;
+  --school-green-dark: #08251a;
+  --school-black: #10110f;
+  --school-gold: #c6a23a;
+}
+
+.app-layout.school-theme .main-content {
+  background-color: #edf2eb;
+  background-image:
+    radial-gradient(ellipse at 20% 0%, rgba(18, 61, 43, 0.1), transparent 55%),
+    radial-gradient(ellipse at 100% 100%, rgba(198, 162, 58, 0.1), transparent 50%);
+}
+
+.app-layout.school-theme .home,
+.app-layout.school-theme .catalog-page,
+.app-layout.school-theme .page,
+.app-layout.school-theme .profile-root,
+.app-layout.school-theme .profile-page,
+.app-layout.school-theme .dashboard,
+.app-layout.school-theme .page-container,
+.app-layout.school-theme .footer,
+.app-layout.school-theme .navbar,
+.app-layout.school-theme .app-header {
+  --paper: #edf2eb;
+  --paper-light: #f8faf6;
+  --paper-dark: #dce6dc;
+  --ink: #111612;
+  --ink-soft: #4c5a50;
+  --brown: #123d2b;
+  --gold: #c6a23a;
+  --gold-light: #e4c75a;
+  --burgundy: #123d2b;
+  --green: #123d2b;
+}
+
+.app-layout.school-theme .home,
+.app-layout.school-theme .catalog-page,
+.app-layout.school-theme .page,
+.app-layout.school-theme .profile-root,
+.app-layout.school-theme .profile-page,
+.app-layout.school-theme .dashboard,
+.app-layout.school-theme .page-container {
+  color: #111612;
+  background-color: #edf2eb;
+  background-image:
+    radial-gradient(ellipse at 20% 0%, rgba(18, 61, 43, 0.08), transparent 55%),
+    radial-gradient(ellipse at 100% 100%, rgba(198, 162, 58, 0.08), transparent 50%);
+}
+
+.app-layout.school-theme .sidebar,
+.app-layout.school-theme .mobile-bar,
+.app-layout.school-theme .navbar,
+.app-layout.school-theme .app-header,
+.app-layout.school-theme .footer,
+.app-layout.school-theme .topbar,
+.app-layout.school-theme .hero {
+  color: #f8faf6;
+  background: linear-gradient(135deg, #123d2b 0%, #10110f 100%);
+  border-color: #c6a23a;
+}
+
+.app-layout.school-theme .hero h1,
+.app-layout.school-theme .hero h2 {
+  color: #f8faf6;
+}
+
+.app-layout.school-theme .stat-card,
+.app-layout.school-theme .panel,
+.app-layout.school-theme .ebook-card,
+.app-layout.school-theme .card,
+.app-layout.school-theme .profile-card,
+.app-layout.school-theme .login-card,
+.app-layout.school-theme .today {
+  background: #f8faf6;
+  border-color: #123d2b;
+}
+
+.app-layout.school-theme .nav-item.is-active,
+.app-layout.school-theme .nav-links a.router-link-active,
+.app-layout.school-theme .category-tabs button.active,
+.app-layout.school-theme .theme-toggle {
+  color: #10110f;
+  background: linear-gradient(180deg, #e4c75a, #c6a23a);
+  border-color: #123d2b;
+}
+
+.app-layout.school-theme .bar-fill {
+  background: linear-gradient(90deg, #123d2b, #c6a23a);
+}
+
+.app-layout.school-theme .admin-login-container {
+  background: linear-gradient(135deg, #123d2b, #10110f);
+}
+
+.app-layout.school-theme .btn-login {
+  color: #10110f;
+  background: #c6a23a;
+}
+
+.app-layout.school-theme .btn-login:hover:not(:disabled) {
+  background: #e4c75a;
+}
+
+.app-layout.school-theme .theme-swatch {
+  background: linear-gradient(135deg, #123d2b 0 45%, #10110f 45% 70%, #c6a23a 70%);
+}
+
+@media (max-width: 640px) {
+  .app-layout.school-theme .theme-toggle {
+    right: 12px;
+    bottom: 12px;
+    padding: 9px 12px;
+  }
+}
